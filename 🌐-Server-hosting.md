@@ -10,6 +10,9 @@
     * Run the StarTruckMP.Server binary file
 1. After the first run it will create a `settings.json` file
 
+> [!NOTE]
+> You need to install .NET 10 Runtime to start the server.
+
 > [!CAUTION]
 > This is an early build of the server, it's not ready for production yet!<br/>
 > Expect bugs and changes.
